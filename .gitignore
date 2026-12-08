@@ -1,0 +1,26 @@
+# Local/editor state
+.cursor/
+.vscode/
+.idea/
+*.swp
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Audit output should remain local unless intentionally curated
+reports/
+audit-output/
