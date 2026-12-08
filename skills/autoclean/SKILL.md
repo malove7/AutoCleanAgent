@@ -1,8 +1,6 @@
 ---
 name: autoclean
-display_name: AutoClean
 description: Universal, technology-independent, read-only code auditing for dead code, duplication, obsolete flags, unused interfaces, dependencies, queries, components, assets, and cross-system impact.
-version: 1.0.0
 metadata:
   short-description: Read-only repository audit with evidence, risk, confidence, and remediation guidance.
   invocation: /autoclean
